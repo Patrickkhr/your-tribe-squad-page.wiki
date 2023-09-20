@@ -1,4 +1,4 @@
-# Methodisch handelen Squadpage 1E - Patrick - Robby - Annelinde
+# (M) Methodisch handelen Squadpage 1E - Patrick - Robby - Annelinde
 
 ## Analyseren:
 Ons proces begon met een goede analyse. We wilden een duidelijk beeld hebben van wat we wilden maken en waar we inspiratie vandaan konden halen. Dit betekende dat we bezig zijn geweest met vergelijkbare ontwerpen te bekijken.
@@ -17,5 +17,14 @@ Om de kwaliteit van ons werk te bepalen, hebben we feedback gekregen van tweedej
 
 ## Conclusie:
 Door deze 'Development Lifecycle' van analyseren, ontwerpen, bouwen, integreren en testen te volgen, is het ons gelukt om ons ontwerp te realiseren in een website.
+
+
+## (S) Samenwerken:
+
+![team canvass](https://github.com/Patrickkhr/your-tribe-squad-page/assets/143999685/0123c2a9-4d91-4dda-a519-c1d70e4d8741)
+
+## (S) Samenwerken: 
+
+
 
 
