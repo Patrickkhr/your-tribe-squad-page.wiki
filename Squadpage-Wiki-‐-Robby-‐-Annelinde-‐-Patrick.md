@@ -24,7 +24,9 @@ Door deze 'Development Lifecycle' van analyseren, ontwerpen, bouwen, integreren 
 ![team canvass](https://github.com/Patrickkhr/your-tribe-squad-page/assets/143999685/0123c2a9-4d91-4dda-a519-c1d70e4d8741)
 
 ## (S) Samenwerken:
-   
+
+Wij hebben deze issues gekregen, en deze hebben wij vervolgens met elkaar besproken en toegepast in onze code.
+
 <img width="1241" alt="image" src="https://github.com/Patrickkhr/your-tribe-squad-page/assets/143999685/cbbf0ad7-4a00-480c-9111-a641140cfb7b">
 
 ## (P) Probleemoplossend vermogen:
