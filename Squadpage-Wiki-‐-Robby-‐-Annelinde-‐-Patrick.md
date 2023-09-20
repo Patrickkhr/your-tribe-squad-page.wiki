@@ -31,7 +31,7 @@ Door deze 'Development Lifecycle' van analyseren, ontwerpen, bouwen, integreren 
 
 ![Breakdownschets_patrick](https://github.com/Patrickkhr/your-tribe-squad-page/assets/143999685/d4199781-f067-4464-a3ff-2ab6011201d0)
 
-
+![Scan documenten](https://github.com/Patrickkhr/your-tribe-squad-page/assets/144004885/9bdc3b56-2dd6-4324-8820-d6ab71dabca6)
 
 
 
